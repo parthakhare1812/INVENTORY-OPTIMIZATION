@@ -1,0 +1,4 @@
+﻿Supplier_Tier,Lead_Time_weeks,Target_CSL,Expedite_Premium_pct,Annual_Relevant_Cost_CU,Meets_95pct_Floor,Eligible_Lowest_Cost_Option,Cost_Scope_Notes
+Standard,3,90%,0,8913.67,No,No,Holding cost + expected shortage cost; PO administration and pipeline carrying set to zero; procurement spend excluded as invariant
+Balanced,2,95%,2,15953.29,Yes,Yes,Holding cost + expedite premium + expected shortage cost; PO administration and pipeline carrying set to zero; procurement spend excluded as invariant
+Expedited,1,98%,5,26915.45,Yes,No,Holding cost + expedite premium + expected shortage cost; PO administration and pipeline carrying set to zero; procurement spend excluded as invariant

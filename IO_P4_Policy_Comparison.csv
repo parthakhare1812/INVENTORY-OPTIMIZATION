@@ -1,0 +1,9 @@
+﻿Policy,SKU,Product,ABC_XYZ,Target_CSL,Safety_Stock_units,ROP_units,Inventory_Position_units,Action,Order_Qty_MOQ_Multiple,Order_Qty_MOQ_Minimum_Only,Annual_Modelled_Cost_CU,Increment_vs_Uniform_95_CU,Cost_Scope
+Cost-minimum eligible,SKU-EB01,Wireless Earbuds,A-X,95%,56.19,452.87,410,Reorder,600,533,10927.0,0.0,EOQ relevant cost + safety-stock carrying + expected shortage; fixed 2-week LT
+Risk-adjusted overlay,SKU-EB01,Wireless Earbuds,A-X,98%,70.16,466.84,410,Reorder,600,533,11085.82,158.82,EOQ relevant cost + safety-stock carrying + expected shortage; fixed 2-week LT
+Cost-minimum eligible,SKU-CH03,USB-C Fast Charger,B-X,95%,59.31,578.11,560,Reorder,1200,1139,6285.08,0.0,EOQ relevant cost + safety-stock carrying + expected shortage; fixed 2-week LT
+Risk-adjusted overlay,SKU-CH03,USB-C Fast Charger,B-X,95%,59.31,578.11,560,Reorder,1200,1139,6285.08,0.0,EOQ relevant cost + safety-stock carrying + expected shortage; fixed 2-week LT
+Cost-minimum eligible,SKU-BT02,Stainless Steel Bottle,C-Y,95%,32.92,317.09,620,No order,800,770,5033.47,0.0,EOQ relevant cost + safety-stock carrying + expected shortage; fixed 2-week LT
+Risk-adjusted overlay,SKU-BT02,Stainless Steel Bottle,C-Y,95%,32.92,317.09,620,No order,800,770,5033.47,0.0,EOQ relevant cost + safety-stock carrying + expected shortage; fixed 2-week LT
+Portfolio total,ALL,All SKUs,Mixed,95/95/95 or 98/95/95,,,,,,,22245.55,0.0,Cost-minimum eligible policy
+Portfolio total,ALL,All SKUs,Mixed,98/95/95,,,,,,,22404.37,158.82,Risk-adjusted overlay

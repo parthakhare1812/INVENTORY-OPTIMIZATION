@@ -1,0 +1,57 @@
+🚀 **Project Completed | Inventory Optimisation & Supply Chain Analytics**
+
+I'm excited to share the completion of my **Inventory Optimisation Project**, an independent supply chain analytics simulation inspired by e-commerce fulfilment operations.
+
+The objective was to understand how businesses can maintain optimal inventory levels, minimise operational costs, prevent stockouts and maintain customer-service levels through data-driven decisions.
+
+I completed this project across four analytical phases.
+
+📌 **Key Areas Covered:**
+
+🔹 **1. Inventory Baseline & ABC–XYZ Analysis**
+- Analysed three product categories: Wireless Earbuds, USB-C Chargers and Stainless Steel Bottles.
+- Classified products based on annual consumption value and demand variability.
+- Identified SKU-specific inventory management priorities.
+
+🔹 **2. EOQ & Order Quantity Optimisation**
+- Calculated Economic Order Quantity (EOQ).
+- Evaluated ordering and inventory holding costs.
+- Incorporated Minimum Order Quantity (MOQ) constraints.
+- Conducted sensitivity analysis under different cost assumptions.
+
+🔹 **3. Service-Level & Safety-Stock Optimisation**
+- Calculated safety stock and reorder points.
+- Evaluated different service-level scenarios.
+- Analysed stockout risk against inventory carrying costs.
+- Developed differentiated inventory policies for different SKUs.
+
+🔹 **4. Final Inventory Policy & Management Review**
+- Compared risk-adjusted and cost-minimum inventory policies.
+- Evaluated Standard, Balanced and Expedited supplier options.
+- Analysed procurement costs against delivery speed.
+- Developed replenishment recommendations and an executive dashboard.
+
+📊 **Project Deliverables**
+- Cumulative Excel workbook containing **50 worksheets**.
+- ABC–XYZ classification model.
+- EOQ and MOQ optimisation framework.
+- Safety-stock and reorder-point calculations.
+- Service-level and cost sensitivity analysis.
+- Supplier comparison and replenishment recommendations.
+- Executive dashboard and final management report.
+
+💡 **My Biggest Learning**
+
+Inventory optimisation is not simply about reducing stock. It is about finding the right balance between working capital, demand uncertainty, procurement costs, supplier lead times and customer-service expectations.
+
+One important takeaway was that the cheapest supplier is not necessarily the best choice. Every inventory decision should consider both financial efficiency and operational risk.
+
+**Tools & Concepts:** Microsoft Excel | Inventory Management | ABC–XYZ Analysis | EOQ | MOQ | Safety Stock | Reorder Point | Supply Chain Analytics | Procurement | Cost Optimisation | KPI Dashboards.
+
+This is an independent educational portfolio simulation. All demand data, inventory balances, supplier costs and operational scenarios are synthetic and do not represent Amazon's internal information.
+
+Completing this project has strengthened my analytical thinking, Excel modelling and understanding of data-driven supply-chain decisions.
+
+Looking forward to exploring more challenging supply chain and operations analytics projects!
+
+#SupplyChainManagement #InventoryOptimization #InventoryManagement #SupplyChainAnalytics #DemandPlanning #EOQ #ABCanalysis #Procurement #OperationsManagement #Excel #DataAnalytics #LearningByDoing

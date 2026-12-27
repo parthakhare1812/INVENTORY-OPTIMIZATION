@@ -1,0 +1,11 @@
+﻿Priority,Action,Owner,Gate,Status,Why_It_Matters
+Critical,"Replace synthetic demand with actual SKU-level orders, shipments, returns and stockout/lost-sales data.",Demand Planning,Before pilot,Open,Prevents policy calibration on simulated demand
+Critical,"Reconcile timestamped on-hand, allocations, purchase orders, backorders and in-transit stock by location.",Inventory Control,Before each order run,Open,Establishes a reliable inventory position
+Critical,"Confirm contractual and observed lead-time distributions, particularly the Bottle.",Procurement,Before policy approval,Open,Resolves one-week versus two-week Bottle lead-time inconsistency
+High,"Confirm MOQ as minimum-only or order multiple, plus pack-size and case-pack rules.",Procurement,Before first PO,Open,Changes recommended order lots
+Critical,Replace CU assumptions with approved currency and Finance/Procurement cost inputs; include PO and pipeline costs where applicable.,Finance + Procurement,Before business case,Open,Supplier policy cost scope is not fully loaded
+High,"Approve SKU-specific CSL targets based on customer promise, criticality and shortage economics.",Supply Chain Leadership,Before pilot,Open,Chooses between cost-minimum and risk-adjusted options
+High,"Run an untouched future forecast test and monitor bias, WAPE/MAPE, MAE and RMSE.",Demand Planning / Analytics,Before production forecast,Open,Current test windows overlap
+Medium,"Apply differentiated review cadence and trend alerts, especially for the C-Y Bottle.",Inventory Control,Ongoing,Open,Bottle demand increased 47.3% between synthetic half-year averages
+High,"Run a limited pilot and compare actual service, inventory days and cost before scale-up.",Supply Chain Operations,After gates,Open,Validates real operating outcomes before scaling
+Medium,"Assign a workbook owner, version assumptions and retain monthly model snapshots.",Supply Chain Analytics,Monthly,Open,Supports reproducibility and ongoing governance
